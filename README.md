@@ -4,7 +4,7 @@
 
 🌐 [gabrielaguiar.app](https://gabrielaguiar.app) · 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-aguiar-fernandes)
 
-**Selected work** — case studies are on the site. The versions shown there are closed source (client or company work, or my own products).
+**Selected work** — case studies are on the site. By Evuli, MoveUp People, Sou Leão and the first version of Linea are closed source.
 
 - **[By Evuli](https://gabrielaguiar.app/en/work/evuli/)** — the operating system for a network of licensed healthcare clinics. Client project, live.
 - **[MoveUp People](https://gabrielaguiar.app/en/work/moveup-people/)** — a full People platform, from hiring to offboarding, built by the HR person who used it every day. Internal system, built at MoveUp Media.
@@ -26,7 +26,7 @@ This portfolio's code is public too: [gabrielaguiar96/portfolio](https://github.
 
 🌐 [gabrielaguiar.app/pt](https://gabrielaguiar.app/pt/) · 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-aguiar-fernandes)
 
-**Trabalhos selecionados** — os cases estão no site. As versões mostradas lá têm código fechado (projeto de cliente, da empresa ou produto próprio).
+**Trabalhos selecionados** — os cases estão no site. By Evuli, MoveUp People, Sou Leão e a primeira versão do Linea têm código fechado.
 
 - **[By Evuli](https://gabrielaguiar.app/pt/work/evuli/)** — o sistema operacional de uma rede de clínicas licenciadas. Projeto de cliente, no ar.
 - **[MoveUp People](https://gabrielaguiar.app/pt/work/moveup-people/)** — uma plataforma de People completa, da contratação ao desligamento, construída por quem é de RH e usava todo dia. Sistema interno, feito na MoveUp Media.
